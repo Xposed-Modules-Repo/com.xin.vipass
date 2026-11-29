@@ -7,13 +7,19 @@
 <a href="https://github.com/Xposed-Modules-Repo/com.xin.vipass">
   <img
     alt="GitHub Downloads"
-    src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/com.xin.vipass/total?style=for-the-badge&label=Downloads"
+    src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/com.xin.vipass/total?style=for-the-badge&amp;label=Downloads"
   />
 </a>
 <a href="https://github.com/Xposed-Modules-Repo/com.xin.vipass/releases">
   <img
     alt="GitHub Release"
-    src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/com.xin.vipass?style=for-the-badge&label=Release"
+    src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/com.xin.vipass?style=for-the-badge&amp;label=Release"
+  />
+</a>
+<a href="https://t.me/vipass_mod">
+  <img
+    alt="加入 ViPass Telegram 频道"
+    src="https://img.shields.io/badge/Telegram-%E9%A2%91%E9%81%93-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"
   />
 </a>
 
